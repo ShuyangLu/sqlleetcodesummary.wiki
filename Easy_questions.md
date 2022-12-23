@@ -8,6 +8,7 @@ Welcome to the sqlleetcodesummary wiki!
 ### left join: 
     175. combine two tables
     183. customers who never order
+    1407. top travellers * ifnull must be outside the subquery for the final result
 
 ### self join: 
     181. employee earn more than manager
@@ -15,6 +16,7 @@ Welcome to the sqlleetcodesummary wiki!
     603. consecutive available seats -- abs(c2.id-c1.id) = 1, distinct 
 ### inner join: 
     197. rising temperature  -- DateDiff(enddate,startdate)=1
+    1571. warehouse manager -- sum unit multiple volumn -- two table join calculation
 
 ## single table group by
 ### having : 
@@ -29,10 +31,15 @@ Welcome to the sqlleetcodesummary wiki!
     595. big countries -- at least >=
     1141. past 30 days active users * Datediff('2019-07-27',activity_date) <30
     1148. article views 
+    1527. patient with a condition -- regex like
 ### calculation:
     1173.immediate food delivery i -- round(subquery / total query)
     1211. queries quality and percentage * - round group by 
     1251. average selling price * sum(price*units)/ sum(units) group by id = average selling price
+### window function
+    1303. find the team size -- count partition by team
+### group_concat
+    1484. Group Sold Products By The Date -- count distinct!
 
 ## delete table:
 ### delete duplicate: 

@@ -5,7 +5,7 @@ Welcome to the sqlleetcodesummary wiki!
 ### not in: 
     1084 sales analysis iii *
 ## join:
-    ### left join: 
+### left join: 
     175. combine two tables
     183. customers who never order
 

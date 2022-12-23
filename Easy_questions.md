@@ -41,6 +41,7 @@ Welcome to the sqlleetcodesummary wiki!
 ## update table:
 ### case sex when 
     627. swap salary *
+    1294. weather type in each country * case when where group by 
 
 
 ## three tables:

@@ -38,7 +38,10 @@ Welcome to the sqlleetcodesummary wiki!
 
 
 ## three tables:
-### subquery id search: 607 sales person *
+### subquery id search: 
+    607 sales person *
+### cross join:
+    1280. students and examinations * -- 1. count(id) not count(1) because count(1) will count null, 2. group by cross join two table
 
 
 

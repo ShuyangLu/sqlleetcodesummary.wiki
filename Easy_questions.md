@@ -2,7 +2,8 @@ Welcome to the sqlleetcodesummary wiki!
 # Easy 
 
 ## two tables:
-### not in: 1084 sales analysis iii *
+### not in: 
+    1084 sales analysis iii *
 ## join:
     ### left join: 175. combine two tables
                    183. customers who never order
@@ -15,7 +16,8 @@ Welcome to the sqlleetcodesummary wiki!
 ## single table group by
 ### having : 182. duplicate email
              1050. actor & director cooperate * having count(*)
-### min : 511. game play analysis 1, get first login date group by id
+### min : 
+     511. game play analysis 1, get first login date group by id
 ### maxcount: 586. customer placing the largest number of orders -- order by count() desc limit 1
               619. biggest single number -- use subquery * max auto null 
 ### where condition:  595. big countries -- at least >=
@@ -27,10 +29,12 @@ Welcome to the sqlleetcodesummary wiki!
     1251. average selling price * sum(price*units)/ sum(units) group by id = average selling price
 
 ## delete table:
-### delete duplicate: 196.Delete duplicate email
+### delete duplicate: 
+     196.Delete duplicate email
 
 ## update table:
-### case sex when 627. swap salary *
+### case sex when 
+    627. swap salary *
 
 
 ## three tables:

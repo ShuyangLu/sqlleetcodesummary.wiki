@@ -29,6 +29,7 @@ when id%2= 1then lead(student,1,student) over (order by id range between current
 ## self join:
 570. managers with at least 5 direct deports -- self join + group by having count
 1440. evaluate boolean expression -- * case when left join
+1459. rectangles area -- * cross join, p1.id<p2.id and condition
 ## tree:
 608. tree node -- * method 1: self_join + nest if -- if(a.p_id is null,'Root',if(b.p_id is null,'Leaf','Inner'))
 method 2: when id in (select p_id from tree) then 'Inner'
@@ -44,4 +45,6 @@ method 2: when id in (select p_id from tree) then 'Inner'
 1077. project employees III -- * rank partition by project order by experience year left join 
 ## union:
 1264. page recommendations -- union get all friends, remove page from userid=1
+## consecutive day:
+1454. active users -- ** first group by remove duplicate, then date_sub(login_date,interval rn day) group by 
 

@@ -27,7 +27,8 @@ when id%2= 1then lead(student,1,student) over (order by id range between current
 1393. capital gain/loss -- sum(if condition)
 1445. apples and oranges -- sum(if condition)
 1867. orders with maximum quantity above average -- understand the question meaning, maxquatity > max(total avg quantity)
-
+## pivot:
+1783. grand slam titles -- union all unpivot, select count group by
 
 
 ## self join:

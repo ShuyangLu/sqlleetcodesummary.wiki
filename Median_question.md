@@ -1,3 +1,5 @@
+having, self join with condition, consecutive time, topN, common relationship
+
 # one table:
 ## subquery: 
 176. second highest salary -- where salary < (selectc max(salary) from employee)
@@ -20,9 +22,11 @@ when id%2= 1then lead(student,1,student) over (order by id range between current
 1164. product price at a given date -- * row_number() order by date desc find the nearest date price change of 2019-08-16
 1285. find the start and end number of continuous ranges -- * log_id- rank() over(order by log_id) as diff -- group by diff get different group
 1308. running total for difference genders -- cumsum by gender and day
+1831. maximum transaction each day -- top N -- dense rank partition by date_format(day,'%Y-%m-%d') order by amount desc
 ## calculation:
 1393. capital gain/loss -- sum(if condition)
 1445. apples and oranges -- sum(if condition)
+1867. orders with maximum quantity above average -- understand the question meaning, maxquatity > max(total avg quantity)
 
 
 
@@ -30,6 +34,9 @@ when id%2= 1then lead(student,1,student) over (order by id range between current
 570. managers with at least 5 direct deports -- self join + group by having count
 1440. evaluate boolean expression -- * case when left join
 1459. rectangles area -- * cross join, p1.id<p2.id and condition
+1951. get common followers -- ** count() join on p1.id<p2.id and r1.follower_id = r2.follower_id group by p1.id, p2.id
+1949. strong friendship -- ** union all, having pair, lock one id left join matching having to lock2 id, get common friend
+
 ## tree:
 608. tree node -- * method 1: self_join + nest if -- if(a.p_id is null,'Root',if(b.p_id is null,'Leaf','Inner'))
 method 2: when id in (select p_id from tree) then 'Inner'
@@ -41,6 +48,8 @@ method 2: when id in (select p_id from tree) then 'Inner'
 1045. customers who bought all products -- group by having count
 1158. market analysis I -- * where and on difference -- left join on two condition not filter remove records, select user_id as buyer_id
 1341. movie rating -- ** max(count) - order by count(*) desc limit 1
+1501. countries you can safely invest in -- * speed up -- union three cte total
+1988. find cutoff score for each school -- left join on schools.capacity >= exam.student_count
 ## window function:
 1077. project employees III -- * rank partition by project order by experience year left join 
 ## union:

@@ -8,25 +8,25 @@ Welcome to the sqlleetcodesummary wiki!
 ### left join: 
     175. combine two tables
     183. customers who never order
-    1407. top travellers * ifnull must be outside the subquery for the final result
-    1587. Bank Account Summary II -- left join then group by having
-    1607. Sellers With No Sales * -- left join add date information
+    1407. top travellers * ifnull must be outside the subquery for the final result  2nd 1min50s √
+    1587. Bank Account Summary II -- left join then group by having  2nd 1min11 √
+    1607. Sellers With No Sales * -- left join add date information  2nd 1min24s √
 ### self join: 
     181. employee earn more than manager
     584. find customer referee -- where two conditions
     603. consecutive available seats -- abs(c2.id-c1.id) = 1, distinct 
-    1731. the number of employees which reports to -- e1 e2
+    1731. the number of employees which reports to -- e1 e2  2nd 1min47s X
 ### inner join: 
     197. rising temperature  -- DateDiff(enddate,startdate)=1
-    1571. warehouse manager -- sum unit multiple volumn -- two table join calculation
+    1571. warehouse manager -- sum unit multiple volumn -- two table join calculation  2nd 2min46s √
 
 ## single table group by
 ### having : 
     182. duplicate email
     1050. actor & director cooperate * having count(*)  2nd 2min √
 ### two group by:
-    1693. daily leads and partners -- group by two condition
-    1741. find total time spent by each employee
+    1693. daily leads and partners -- group by two condition  2nd 53s √
+    1741. find total time spent by each employee  2nd 1min7s √
 ### min : 
     511. game play analysis 1, get first login date group by id
 ### maxcount: 
@@ -34,27 +34,29 @@ Welcome to the sqlleetcodesummary wiki!
     619. biggest single number -- use subquery * max auto null 
 ### where condition:  
     595. big countries -- at least >=
-    1141. past 30 days active users * Datediff('2019-07-27',activity_date) <30
-    1148. article views 
-    1527. patient with a condition -- regex like
-    1581. customer who visit but no transactions *
-    1729. find followers count -- count distinct follower
-    1757. recyable and low fat
-    1890. year(stamp) = 2020
+    1141. past 30 days active users * Datediff('2019-07-27',activity_date) <30 2nd 2min X
+    1148. article views  2nd 1min √
+    1527. patient with a condition -- regex like  2nd 1min4s √  
+    1581. customer who visit but no transactions * 2nd 5min X
+    1729. find followers count -- count distinct follower  2nd 47s √
+    1757. recyable and low fat  2nd 38s √
+    1890. year(stamp) = 2020  2nd 1min43s X
 ### calculation:
-    1173.immediate food delivery i -- round(subquery / total query)
-    1211. queries quality and percentage * - round group by 
-    1251. average selling price * sum(price*units)/ sum(units) group by id = average selling price
-    1633. Percentage of Users Attended a Contest * count()/count(*) from .. group by..
-    1873. bonus -- odd number + if, odd number = id%2 = 1 or MOD(employee_id,2)!=0
+    1173.immediate food delivery i -- round(subquery / total query)  2nd 3min39s √
+    1211. queries quality and percentage * - round group by 2nd 2min √
+    1251. average selling price * sum(price*units)/ sum(units) group by id = average selling price 2nd 2min48s √
+    1633. Percentage of Users Attended a Contest * count()/count(*) from .. group by..  2nd 1min50s √
+    1873. bonus -- odd number + if, odd number = id%2 = 1 or MOD(employee_id,2)!=0  2nd 1min26s √
 ### window function
-    1303. find the team size -- count partition by team
+    1303. find the team size -- count partition by team 2nd 1min √
 ### group_concat
-    1484. Group Sold Products By The Date -- count distinct!
-    1667. fixed name in a table -- concat(a,b,c) -- upper(substring(name, start,end))
+    1484. Group Sold Products By The Date -- count distinct!  2nd 1min11s √
+    1667. fixed name in a table -- concat(a,b,c) -- upper(substring(name, start,end))  2nd 55s √
 
 ## union
-### long table, wid table transfer -- 1795. rerange products table
+### long table, wid table transfer -- 
+    1795. rerange products table  2nd 1min X
+    1965. employees with missing information -- left join union 2nd 1min50s √
 
 ## delete table:
 ### delete duplicate: 
@@ -63,7 +65,7 @@ Welcome to the sqlleetcodesummary wiki!
 ## update table:
 ### case sex when 
     627. swap salary *  2nd 1min √
-    1294. weather type in each country * case when where group by 
+    1294. weather type in each country * case when where group by 2nd 4min √
 
 
 
@@ -71,7 +73,7 @@ Welcome to the sqlleetcodesummary wiki!
 ### subquery id search: 
     607 sales person *
 ### cross join:
-    1280. students and examinations * -- 1. count(id) not count(1) because count(1) will count null, 2. group by cross join two table
+    1280. students and examinations * -- 1. count(id) not count(1) because count(1) will count null, 2. group by cross join two table 2nd 6min √
 
 # second round fail:
 197. rising temperature
@@ -80,6 +82,19 @@ Welcome to the sqlleetcodesummary wiki!
 619. biggest single number --first get single number then get max
 1050. group by two condition, not use window function
 1084. filter all not in, then join
+1141. datediff from 0-30
+1173. speed up, only use sum with condition
+1211.speed up round, avg
+1251. speed up, join two condition group by 
+1280. speed up, cross join count can return 0
+1294. speed up, avg groupby date_format(day,'%Y%m') = 201911
+1571. speed up, sum()
+1581. visit_id not in select group by
+1731. self join 
+1795. where price is not null
+1890. year(time_stamp) = 2020
+
+
 
 
 

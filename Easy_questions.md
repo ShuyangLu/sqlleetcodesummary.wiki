@@ -3,7 +3,7 @@ Welcome to the sqlleetcodesummary wiki!
 
 ## two tables:
 ### not in: 
-    1084 sales analysis iii *
+    1084 sales analysis iii * 2nd 4min √
 ## join:
 ### left join: 
     175. combine two tables
@@ -79,6 +79,7 @@ Welcome to the sqlleetcodesummary wiki!
 607. sale person not in id
 619. biggest single number --first get single number then get max
 1050. group by two condition, not use window function
+1084. filter all not in, then join
 
 
 

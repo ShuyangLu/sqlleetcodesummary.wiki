@@ -23,7 +23,7 @@ Welcome to the sqlleetcodesummary wiki!
 ## single table group by
 ### having : 
     182. duplicate email
-    1050. actor & director cooperate * having count(*)
+    1050. actor & director cooperate * having count(*)  2nd 2min √
 ### two group by:
     1693. daily leads and partners -- group by two condition
     1741. find total time spent by each employee
@@ -62,7 +62,7 @@ Welcome to the sqlleetcodesummary wiki!
 
 ## update table:
 ### case sex when 
-    627. swap salary *
+    627. swap salary *  2nd 1min √
     1294. weather type in each country * case when where group by 
 
 
@@ -72,6 +72,14 @@ Welcome to the sqlleetcodesummary wiki!
     607 sales person *
 ### cross join:
     1280. students and examinations * -- 1. count(id) not count(1) because count(1) will count null, 2. group by cross join two table
+
+# second round fail:
+197. rising temperature
+603. consecutive seat 
+607. sale person not in id
+619. biggest single number --first get single number then get max
+1050. group by two condition, not use window function
+
 
 
 

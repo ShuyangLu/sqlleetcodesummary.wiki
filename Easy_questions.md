@@ -76,23 +76,23 @@ Welcome to the sqlleetcodesummary wiki!
     1280. students and examinations * -- 1. count(id) not count(1) because count(1) will count null, 2. group by cross join two table 2nd 6min √
 
 # second round fail:
-197. rising temperature
-603. consecutive seat 
-607. sale person not in id
-619. biggest single number --first get single number then get max
-1050. group by two condition, not use window function
-1084. filter all not in, then join
-1141. datediff from 0-30
-1173. speed up, only use sum with condition
-1211.speed up round, avg
-1251. speed up, join two condition group by 
-1280. speed up, cross join count can return 0
-1294. speed up, avg groupby date_format(day,'%Y%m') = 201911
-1571. speed up, sum()
-1581. visit_id not in select group by
-1731. self join 
-1795. where price is not null
-1890. year(time_stamp) = 2020
+    197. rising temperature
+    603. consecutive seat 
+    607. sale person not in id
+    619. biggest single number --first get single number then get max
+    1050. group by two condition, not use window function
+    1084. filter all not in, then join
+    1141. datediff from 0-30
+    1173. speed up, only use sum with condition
+    1211.speed up round, avg
+    1251. speed up, join two condition group by 
+    1280. speed up, cross join count can return 0
+    1294. speed up, avg groupby date_format(day,'%Y%m') = 201911
+    1571. speed up, sum()
+    1581. visit_id not in select group by
+    1731. self join 
+    1795. where price is not null
+    1890. year(time_stamp) = 2020
 
 
 

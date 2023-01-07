@@ -76,23 +76,31 @@ Welcome to the sqlleetcodesummary wiki!
     1280. students and examinations * -- 1. count(id) not count(1) because count(1) will count null, 2. group by cross join two table 2nd 6min √
 
 # second round fail:
-    197. rising temperature
-    603. consecutive seat 
-    607. sale person not in id
-    619. biggest single number --first get single number then get max
-    1050. group by two condition, not use window function
-    1084. filter all not in, then join
-    1141. datediff from 0-30
-    1173. speed up, only use sum with condition
-    1211.speed up round, avg
-    1251. speed up, join two condition group by 
-    1280. speed up, cross join count can return 0
-    1294. speed up, avg groupby date_format(day,'%Y%m') = 201911
-    1571. speed up, sum()
-    1581. visit_id not in select group by
-    1731. self join 
-    1795. where price is not null
-    1890. year(time_stamp) = 2020
+    197. rising temperature  3rd 1min18s √ self join
+    603. consecutive seat  3rd 1min √ self join, distinct
+    607. sale person not in id  3rd 1min √ where id not in () subquery
+    619. biggest single number --first get single number then get max  3rd 1min20s √ subquery first get single 
+    1050. group by two condition, not use window function  3rd 55s √ group by two condition
+    1084. filter all not in, then join  join, 3rd having 1min35s X join, group by having max() min()
+    1141. datediff from 0-30  3rd 2min24 X datesub >,2019-0727 <=
+    1173. speed up, only use sum with condition  3rd 1min28s √
+    1211. speed up round, avg  3rd 1min42s √
+    1251. speed up, join two condition group by  3rd 1min25 X purchase date between start and end
+    1280. speed up, cross join count can return 0  ****** 3rd 5mins X cross join leftjoin on two condition
+    1294. speed up, avg groupby date_format(day,'%Y%m') = 201911 3rd 2min18s X <= cte
+    1571. speed up, sum() 3rd 1min7s √ 
+    1581. visit_id not in select group by 3rd 2min13s X not in subquery
+    1731. self join 3rd 1min24s √
+    1795. where price is not null 3rd 1min02s √
+    1890. year(time_stamp) = 2020  3rd 1min23s X max(time_stamp)
+
+# third round fail:
+    1084.
+    1141.
+    1251.
+    1280.
+    1581.
+    1890.
 
 
 

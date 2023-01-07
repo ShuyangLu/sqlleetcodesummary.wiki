@@ -95,13 +95,13 @@ Welcome to the sqlleetcodesummary wiki!
     1890. year(time_stamp) = 2020  3rd 1min23s X max(time_stamp)
 
 # third round fail:
-    1084.
-    1141.
-    1251.
-    1280.
-    1294.
-    1581.
-    1890.
+    1084. in can not exclude 2 sold in spring and fall, first join than group having works 4th 1min23s X
+    1141. 4th 2min √
+    1251. 4th 1min41s √ round
+    1280. 4th 1min24s √
+    1294. 4th 2min34s √ day_format
+    1581. 4th 1min37s X
+    1890. 4th 39s √
 
 
 

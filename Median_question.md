@@ -80,7 +80,7 @@ having, self join with condition, consecutive time, topN, common relationship
     1321. order by visited_on rows between 6 preceding and current row, subquery where datediff(,select) >=6
     1341. speed up order by avg() desc
     1440. left join v1 left join v2
-    1445. ***** group by date_sub(date, interval rn day)
+    1454. ***** group by date_sub(date, interval rn day)
     1501. where (id=caller_id or id = callee_id) and country_code = 
     1596. rank partition by customer_id
     1699. where person1<person2

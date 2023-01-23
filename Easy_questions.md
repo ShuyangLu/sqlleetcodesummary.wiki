@@ -103,6 +103,17 @@ Welcome to the sqlleetcodesummary wiki!
     1581. 4th 1min37s X
     1890. 4th 39s √
 
+# all fourth round:
+    584. X -- not join, directly use where 
+    586. order by count() limit 1
+    607. speed up 3 mins
+    1084. only sold in 2019 spring, left join group by product_id having min >0101 and max <=0331
+    1141. write where date before group by and (] date
+    1280. speed up 2min28s
+    1294. speed up 3min15s
+    1407. speed up 3min08s, not need subquery
+    1587. having sum(), not use subquery where
+    END
 
 
 
